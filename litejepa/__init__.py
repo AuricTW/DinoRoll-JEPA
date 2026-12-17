@@ -1,0 +1,1 @@
+from .configuration_litejepa import LiteJEPAConfig as LiteJEPAConfig

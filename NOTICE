@@ -1,0 +1,12 @@
+DinoRoll-JEPA
+
+This project plugs into LeRobot (https://github.com/huggingface/lerobot, Apache-2.0) through the
+MINERVA fork (https://github.com/k1000dai/MINERVA, Apache-2.0). litejepa/processor_litejepa.py
+reuses MINERVA's task-ID processor step; the policy structure (temporal ensembling, queues,
+processor pipeline) follows MINERVA's tinyflow policy. Evaluation uses LeRobot's LIBERO
+environment.
+
+The recurrent latent rollout over groups of expert actions follows the idea described in
+Roll-JEPA (https://github.com/teee000/Roll-JEPA). No Roll-JEPA code is included.
+
+Training targets are computed with DINOv2 (facebook/dinov2-small, Apache-2.0).
